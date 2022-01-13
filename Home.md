@@ -5,7 +5,7 @@ Welcome to the pupfinder wiki!
 [Pupfinder live](https://www.google.com)
 
 * [MVP List](https://github.com/annkim10/pupfinder/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/annkim10/pupfinder/wiki/Pupfinder-Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
