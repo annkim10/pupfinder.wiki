@@ -12,20 +12,39 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* Users have many `favorites`
 
-## `pups` ##
+## `rescue_orgs` ##
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| pup_name    | string    | not null, indexed     |
-| pup_breed   | string    | not null, indexed     |
-| pup_size    | string    | not null, indexed     |
-| pup_gender  | string    | not null, indexed     |
-| pup_age     | string    | not null, indexed     |
-| pup_org     | string    | not null, indexed     |
-| pup_color   | string    | not null, indexed     |
+| org_name    | string    | not null, indexed     |
+| org_address | string    | not null              |
+| org_email   | string    | not null              |
+| org_phone   | string    | not null              |
+| org_website | string    | not null              |
+| org_bio     | text      | not null              |
+| org_policy  | text      | not null              |
 
+* Every rescue organization has many `pups`
+
+## `pups` ##
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| org_id      | integer   | not null, indexed, foreign key |
+| pup_name    | string    | not null                       |
+| pup_breed   | string    | not null                       |
+| pup_size    | string    | not null                       |
+| pup_gender  | string    | not null                       |
+| pup_age     | string    | not null                       |
+| pup_org     | string    | not null                       |
+| pup_color   | string    | not null                       |
+| pup_bio     | text      | not null                       |
+
+* Each pup belongs to a rescue organization referenced by org_id
 
 ## `favorites` ##
 
