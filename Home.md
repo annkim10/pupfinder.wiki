@@ -2,7 +2,7 @@ Welcome to the pupfinder wiki!
 
 # Pupfinder Design Documents #
 
-[Pupfinder live](https://www.google.com)
+[Pupfinder live](#)
 
 * [MVP List](https://github.com/annkim10/pupfinder/wiki/MVP-List)
 * [Schema](https://github.com/annkim10/pupfinder/wiki/Pupfinder-Schema)
