@@ -5,6 +5,7 @@ Pupfinder, a Petfinder clone, is a web application that allows users to search f
 2. **User Auth** - new account creation/login/demo login (2 days)
 * Users can sign up, sign in, logout
 * Users can use a demo login to try the site
+* Rescue orgs can sign in and post a pup 
 
 3. **Pup Match Quiz** (2 days)
 * Users can fill out a questionnaire to match with a pup 
