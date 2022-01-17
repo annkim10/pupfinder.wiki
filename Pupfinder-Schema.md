@@ -41,7 +41,6 @@
 | pup_gender  | string    | not null                       |
 | pup_age     | string    | not null                       |
 | pup_org     | string    | not null                       |
-| pup_color   | string    | not null                       |
 | pup_bio     | text      | not null                       |
 
 * Each pup belongs to a rescue organization referenced by org_id
