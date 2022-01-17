@@ -25,7 +25,6 @@
 | org_phone   | string    | not null              |
 | org_website | string    | not null              |
 | org_bio     | text      | not null              |
-| org_policy  | text      | not null              |
 
 * Every rescue organization has many `pups`
 
