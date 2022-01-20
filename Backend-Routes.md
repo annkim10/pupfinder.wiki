@@ -22,5 +22,5 @@
 * `POST /api/favorites` - favorites a pup
 * `DELETE /api/favorites/:id` - unfavorite a pup 
 
-NOTE: `favorites` does not include a `GET` route as it will be rendered under the user's show page as depicted in the [Sample State](#)
+NOTE: `favorites` does not include a `GET` route as it will be rendered under the user's show page as depicted in the [Sample State](https://github.com/annkim10/pupfinder/wiki/Sample-State)
 
